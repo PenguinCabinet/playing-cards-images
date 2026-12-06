@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="336" viewBox="0 0 240 336">
+<title>Playing Card Back</title>
+<defs>
+  <pattern id="woven-diamonds" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M12 0 L24 12 L12 24 L0 12 Z M0 0 L24 24 M24 0 L0 24"
+          fill="none" stroke="#d9aa55" stroke-width=".8"/>
+    <path d="M12 5 L19 12 L12 19 L5 12 Z"
+          fill="none" stroke="#c7354b" stroke-width=".7"/>
+  </pattern>
+  <clipPath id="card-back-clip">
+    <rect x="10" y="10" width="220" height="316" rx="14"/>
+  </clipPath>
+</defs>
+<rect x="1.5" y="1.5" width="237" height="333" rx="15" fill="#fffdf8" stroke="#c9c1b3" stroke-width="3"/>
+<g clip-path="url(#card-back-clip)">
+  <rect x="10" y="10" width="220" height="316" rx="14" fill="#263d56"/>
+  <rect x="10" y="10" width="220" height="316" fill="url(#woven-diamonds)"/>
+  <rect x="18" y="18" width="204" height="300" rx="10" fill="none" stroke="#d9aa55" stroke-width="2.5"/>
+  <rect x="24" y="24" width="192" height="288" rx="7" fill="none" stroke="#c7354b" stroke-width="1.5"/>
+  <path d="M36 40 L200 296 M200 40 L36 296 M36 296 L200 40 M200 296 L36 40"
+        fill="none" stroke="#d9aa55" stroke-width="1" opacity=".85"/>
+  <path d="M120 68 L191 168 L120 268 L49 168 Z"
+        fill="#263d56" stroke="#d9aa55" stroke-width="3"/>
+  <path d="M120 82 L177 168 L120 254 L63 168 Z"
+        fill="none" stroke="#c7354b" stroke-width="2"/>
+  <path d="M120 98 L163 168 L120 238 L77 168 Z"
+        fill="none" stroke="#d9aa55" stroke-width="1.5"/>
+  <path d="M120 108 L132 151 L168 168 L132 185 L120 228 L108 185 L72 168 L108 151 Z"
+        fill="#c7354b" stroke="#d9aa55" stroke-width="2"/>
+  <path d="M120 126 L127 160 L154 168 L127 176 L120 210 L113 176 L86 168 L113 160 Z"
+        fill="#d9aa55" stroke="#263d56" stroke-width="2"/>
+  <path d="M120 158 L130 168 L120 178 L110 168 Z"
+        fill="#d9aa55" stroke="#263d56" stroke-width="2"/>
+</g>
+</svg>
