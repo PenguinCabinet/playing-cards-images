@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="336" viewBox="0 0 240 336">
 <title>8 of Diamonds</title>
 <rect x="1.5" y="1.5" width="237" height="333" rx="15" fill="#fffdf8" stroke="#c9c1b3" stroke-width="3"/>
-<g><text x="25" y="38" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#c7354b" >8</text><text x="25" y="79.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="22" fill="#c7354b">♦</text></g>
-<g transform="rotate(180 120 168)"><text x="25" y="38" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#c7354b" >8</text><text x="25" y="79.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="22" fill="#c7354b">♦</text></g>
-<text x="83" y="100.6" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="34" fill="#c7354b">♦</text>
-<text x="157" y="100.6" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="34" fill="#c7354b">♦</text>
-<text x="83" y="153.6" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="34" fill="#c7354b">♦</text>
-<text x="157" y="153.6" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="34" fill="#c7354b">♦</text>
-<text x="83" y="205.6" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="34" fill="#c7354b" transform="rotate(180 83 194)">♦</text>
-<text x="157" y="205.6" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="34" fill="#c7354b" transform="rotate(180 157 194)">♦</text>
-<text x="83" y="258.6" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="34" fill="#c7354b" transform="rotate(180 83 247)">♦</text>
-<text x="157" y="258.6" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="34" fill="#c7354b" transform="rotate(180 157 247)">♦</text>
+<g><text x="25" y="38" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#c7354b" >8</text><text x="25" y="79.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="22" fill="#c7354b">♦</text></g>
+<g transform="rotate(180 120 168)"><text x="25" y="38" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#c7354b" >8</text><text x="25" y="79.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="22" fill="#c7354b">♦</text></g>
+<text x="83" y="98.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="28" fill="#c7354b">♦</text>
+<text x="157" y="98.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="28" fill="#c7354b">♦</text>
+<text x="83" y="151.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="28" fill="#c7354b">♦</text>
+<text x="157" y="151.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="28" fill="#c7354b">♦</text>
+<text x="83" y="203.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="28" fill="#c7354b" transform="rotate(180 83 194)">♦</text>
+<text x="157" y="203.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="28" fill="#c7354b" transform="rotate(180 157 194)">♦</text>
+<text x="83" y="256.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="28" fill="#c7354b" transform="rotate(180 83 247)">♦</text>
+<text x="157" y="256.5" text-anchor="middle" font-family="DejaVu Sans, Segoe UI Symbol, sans-serif" font-size="28" fill="#c7354b" transform="rotate(180 157 247)">♦</text>
 </svg>

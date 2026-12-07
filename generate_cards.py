@@ -49,7 +49,7 @@ def pip(x, y, suit, color, size=39, rotate=False):
 def corner(rank, suit, color, x, y, rotate=False):
     turn = ' transform="rotate(180 120 168)"' if rotate else ""
     return (
-        f'<g{turn}>{text(x, y, rank, 27, color)}'
+        f'<g{turn}>{text(x, y, rank, 34, color)}'
         f'{pip(x, y + 34, suit, color, 22)}</g>'
     )
 
@@ -117,10 +117,12 @@ def court_figure(rank, suit, color):
         '</g>'
     )
     return (
+        f'<g transform="translate(120 168) scale(.88) translate(-120 -168)">'
         f'<rect x="51" y="51" width="138" height="234" rx="8" '
         f'fill="#f8f3e8" stroke="{color}" stroke-width="2"/>'
         f'{one}<g transform="rotate(180 120 168)">{one}</g>'
         f'<path d="M57 168 H183" stroke="{color}" stroke-width="1" opacity=".35"/>'
+        f'</g>'
     )
 
 
@@ -136,9 +138,9 @@ def card_svg(rank, filename_rank, suit_name, suit, color):
         parts.append(court_figure(rank, suit, color))
     elif rank == "A":
         parts.extend([
-            f'<circle cx="120" cy="168" r="58" fill="none" stroke="{color}" stroke-width="2" opacity=".3"/>',
-            pip(120, 177, suit, color, 92),
-            f'<path d="M83 239 H157" stroke="{color}" stroke-width="2" opacity=".45"/>',
+            f'<circle cx="120" cy="168" r="49" fill="none" stroke="{color}" stroke-width="2" opacity=".3"/>',
+            pip(120, 177, suit, color, 76),
+            f'<path d="M91 239 H149" stroke="{color}" stroke-width="2" opacity=".45"/>',
         ])
     else:
         positions = {
@@ -154,7 +156,7 @@ def card_svg(rank, filename_rank, suit_name, suit, color):
         }[rank]
         for x, y in positions:
             # Lower pips face the opposite direction, as on a physical card.
-            parts.append(pip(x, y, suit, color, 34, rotate=y > 168))
+            parts.append(pip(x, y, suit, color, 28, rotate=y > 168))
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
 
@@ -171,6 +173,7 @@ def joker_svg(color, accent, name):
   <text x="29" y="35" text-anchor="middle" font-size="13" letter-spacing=".2">JOKER</text>
   <path d="M29 41 L32 48 L39 51 L32 54 L29 61 L26 54 L19 51 L26 48 Z" fill="{accent}"/>
 </g>
+<g transform="translate(120 168) scale(.9) translate(-120 -168)">
 <rect x="43" y="47" width="154" height="242" rx="12" fill="#f8f3e8" stroke="{color}" stroke-width="2"/>
 <path d="M56 82 Q120 62 184 82 M56 254 Q120 274 184 254" fill="none" stroke="{accent}" stroke-width="3"/>
 <g stroke="#473b32" stroke-width="2" stroke-linejoin="round">
@@ -183,6 +186,7 @@ def joker_svg(color, accent, name):
   <path d="M91 216 l-9 13 15 1 M149 216 l9 13-15 1" fill="none" stroke="{accent}" stroke-width="3"/>
 </g>
 <path d="M120 279 l-7 7 7 7 7-7 Z" fill="{accent}"/>
+</g>
 </svg>
 """
 
